@@ -45,16 +45,16 @@ public class S2IdepixOp extends Operator {
             description = " Write all feature values to the target product")
     private boolean copyFeatureValues;
 
-    @Parameter(defaultValue = "true", label = " Compute mountain shadow")
+    @Parameter(defaultValue = "false", label = " Compute mountain shadow")
     private boolean computeMountainShadow;
 
     @Parameter(defaultValue = "false", label = " Compute cloud shadow")
     private boolean computeCloudShadow = false;
 
-    @Parameter(defaultValue = "true", label = " Compute a cloud buffer")
+    @Parameter(defaultValue = "false", label = " Compute a cloud buffer")
     private boolean computeCloudBuffer;
 
-    @Parameter(defaultValue = "true", label = " Compute a cloud buffer also for cloud ambiguous pixels")
+    @Parameter(defaultValue = "false", label = " Compute a cloud buffer also for cloud ambiguous pixels")
     private boolean computeCloudBufferForCloudAmbiguous;
 
     @Parameter(defaultValue = "2", interval = "[0,100]",
@@ -66,17 +66,17 @@ public class S2IdepixOp extends Operator {
     private String demName = "SRTM 3Sec";
 
 
-    @Parameter(defaultValue = "true",
+    @Parameter(defaultValue = "false",
             label = " Flag land and water pixels",
             description = " Flag land and water pixels")
     private boolean flagLandWater;
 
     @Parameter(defaultValue = "true",
-            label = " Flag land and water pixels",
-            description = " Flag land and water pixels")
+            label = " Flag clear land and water pixels",
+            description = " Flag clear land and water pixels")
     private boolean flagClearLandWater;
 
-    @Parameter(defaultValue = "true",
+    @Parameter(defaultValue = "false",
             label = " Flag snow/ice pixels",
             description = " Flag snow/ice pixels")
     private boolean flagSnowIce;
@@ -101,12 +101,12 @@ public class S2IdepixOp extends Operator {
             description = " Flag brightwhite pixels")
     private boolean flagBrightWhite;
 
-    @Parameter(defaultValue = "true",
+    @Parameter(defaultValue = "false",
             label = " Flag vegetation risk pixels",
             description = " Flag vegetation risk pixels")
     private boolean flagVegRisk;
 
-    @Parameter(defaultValue = "true",
+    @Parameter(defaultValue = "false",
             label = " Flag cirrus clouds",
             description = " Flag cirrus clouds")
     private boolean flagCirrusClouds;

@@ -116,13 +116,14 @@ public class S2IdepixAlgorithm {
     }
 
     public boolean isClearSnow() {
-        return (!isInvalid() && !(lat < 30 && lat > -30) &&
-                ndsiValue() > getNdsiThreshold() &&
-                !(isB3B11Water() && (tc1Value() < getTc1Threshold()))) ||
-                (!isInvalid() && (lat < 30 && lat > -30) &&
-                        elevation > getElevationSnowThreshold() &&
-                        ndsiValue() > getNdsiThreshold() &&
-                        !(isB3B11Water() && (tc1Value() < getTc1Threshold())));
+//        return (!isInvalid() && !(lat < 30 && lat > -30) &&
+//                ndsiValue() > getNdsiThreshold() &&
+//                !(isB3B11Water() && (tc1Value() < getTc1Threshold()))) ||
+//                (!isInvalid() && (lat < 30 && lat > -30) &&
+//                        elevation > getElevationSnowThreshold() &&
+//                        ndsiValue() > getNdsiThreshold() &&
+//                        !(isB3B11Water() && (tc1Value() < getTc1Threshold())));
+        return false;
     }
 
     public boolean isLand() {

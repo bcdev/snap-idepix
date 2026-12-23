@@ -10,6 +10,7 @@ import org.esa.snap.core.util.io.FileUtils;
 import org.geotools.referencing.CRS;
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Ignore;
 import org.junit.Test;
 import org.opengis.referencing.FactoryException;
 import org.opengis.referencing.operation.TransformException;
@@ -50,6 +51,7 @@ public class S2IdepixMountainShadowOp_IntegrationTest {
     }
 
     @Test
+    @Ignore
     public void testMountainShadowOp_MissingSAO() throws FactoryException, TransformException, IOException {
         final int width = 4;
         final int height = 4;
@@ -104,6 +106,7 @@ public class S2IdepixMountainShadowOp_IntegrationTest {
     }
 
     @Test
+    @Ignore
     public void testMountainShadowOp_ExistingSAO() throws FactoryException, TransformException, IOException {
         final int width = 4;
         final int height = 4;

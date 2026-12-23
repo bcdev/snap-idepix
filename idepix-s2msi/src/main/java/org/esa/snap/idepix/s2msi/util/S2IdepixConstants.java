@@ -99,25 +99,42 @@ public class S2IdepixConstants {
     public static final String ELEVATION_BAND_NAME = "elevation";
 
     public static final String[] S2_MSI_REFLECTANCE_BAND_NAMES = {
-            "B1",
-            "B2",
-            "B3",
-            "B4",
-            "B5",
-            "B6",
-            "B7",
-            "B8",
-            "B8A",
-            "B9",
-            "B10",
-            "B11",
-            "B12"
+//            "B1",
+//            "B2",
+//            "B3",
+//            "B4",
+//            "B5",
+//            "B6",
+//            "B7",
+//            "B8",
+//            "B8A",
+//            "B9",
+//            "B10",
+//            "B11",
+//            "B12",
+            "b01",
+            "b02",
+            "b03",
+            "b04",
+            "b05",
+            "b06",
+            "b07",
+            "b08",
+            "b8a",
+            "b09",
+            "b10",
+            "b11",
+            "b12"
     };
 
-    public static final String SUN_ZENITH_BAND_NAME = "sun_zenith";
-    public static final String SUN_AZIMUTH_BAND_NAME = "sun_azimuth";
-    public static final String VIEW_ZENITH_BAND_NAME = "view_zenith_mean";
-    public static final String VIEW_AZIMUTH_BAND_NAME = "view_azimuth_mean";
+//    public static final String SUN_ZENITH_BAND_NAME = "sun_zenith";
+//    public static final String SUN_AZIMUTH_BAND_NAME = "sun_azimuth";
+//    public static final String VIEW_ZENITH_BAND_NAME = "view_zenith_mean";
+//    public static final String VIEW_AZIMUTH_BAND_NAME = "view_azimuth_mean";
+    public static final String SUN_ZENITH_BAND_NAME = "sza";
+    public static final String SUN_AZIMUTH_BAND_NAME = "saa";
+    public static final String VIEW_ZENITH_BAND_NAME = "vza_mean";
+    public static final String VIEW_AZIMUTH_BAND_NAME = "vaa_mean";
 
     public static final String[] S2_MSI_ANNOTATION_BAND_NAMES = {
             SUN_ZENITH_BAND_NAME,

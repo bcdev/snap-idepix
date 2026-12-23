@@ -49,18 +49,33 @@ public class S2IdepixClassificationOp extends Operator {
 
     private static final float WATER_MASK_SOUTH_BOUND = -58.0f;
 
-    private static final String VALID_PIXEL_EXPRESSION = "B1.raw > 0 " +
-            "and B2.raw > 0 " +
-            "and B3.raw > 0 " +
-            "and B4.raw > 0 " +
-            "and B5.raw > 0 " +
-            "and B6.raw > 0 " +
-            "and B7.raw > 0 " +
-            "and B8.raw > 0 " +
-            "and B8A.raw > 0 " +
-            "and B9.raw > 0 " +
-            "and B11.raw > 0 " +
-            "and B12.raw > 0";
+//    private static final String VALID_PIXEL_EXPRESSION = "B1.raw > 0 " +
+//            "and B2.raw > 0 " +
+//            "and B3.raw > 0 " +
+//            "and B4.raw > 0 " +
+//            "and B5.raw > 0 " +
+//            "and B6.raw > 0 " +
+//            "and B7.raw > 0 " +
+//            "and B8.raw > 0 " +
+//            "and B8A.raw > 0 " +
+//            "and B9.raw > 0 " +
+//            "and B11.raw > 0 " +
+//            "and B12.raw > 0";
+
+        private static final String VALID_PIXEL_EXPRESSION = "b01.raw > 0 " +
+            "and b02.raw > 0 " +
+            "and b03.raw > 0 " +
+            "and b04.raw > 0 " +
+            "and b05.raw > 0 " +
+            "and b06.raw > 0 " +
+            "and b07.raw > 0 " +
+            "and b08.raw > 0 " +
+            "and b8a.raw > 0 " +
+            "and b09.raw > 0 " +
+            "and b11.raw > 0 " +
+            "and b12.raw > 0";
+
+
 
     @Parameter(defaultValue = "false",
             label = " Write feature values to the target product",
@@ -98,8 +113,8 @@ public class S2IdepixClassificationOp extends Operator {
     private boolean flagLandWater;
 
     @Parameter(defaultValue = "true",
-            label = " Flag land and water pixels",
-            description = " Flag land and water pixels")
+            label = " Flag clear land and water pixels",
+            description = " Flag clear land and water pixels")
     private boolean flagClearLandWater;
 
     @Parameter(defaultValue = "true",
@@ -107,7 +122,7 @@ public class S2IdepixClassificationOp extends Operator {
             description = " Flag snow/ice pixels")
     private boolean flagSnowIce;
 
-    @Parameter(defaultValue = "true",
+    @Parameter(defaultValue = "false",
             label = " Flag snow/ice pixels as cloud sure",
             description = " Flag snow/ice pixels as cloud sure")
     private boolean flagSnowIceAsCloudSure;
